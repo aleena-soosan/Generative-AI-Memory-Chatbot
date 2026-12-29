@@ -1,0 +1,33 @@
+# API keys
+.env
+.env.*
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# SQLite database
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# ChromaDB vector storage
+chroma_memory/
+chroma_db/
+
+# Private uploaded documents
+uploads/
+
+# Installation logs
+pip-install-log.txt
+
+# Editor files
+.vscode/
